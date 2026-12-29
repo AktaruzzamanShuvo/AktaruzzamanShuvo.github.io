@@ -117,7 +117,7 @@ const SITE_DATA = {
         ],
         tools: "OrCAD/PSPICE · Proteus · Quartus · MATLAB/Simulink · AutoCAD · PowerWorld · Cadence Virtuoso · HOMER Pro · Origin",
         hardware: "Arduino Uno · Arduino Nano · ESP8266 NodeMCU · MPU 8086 · FPGA Board · Various sensor systems",
-        slides: ["../assets/images/slide1.jpg"]
+       /* slides: ["../assets/images/slide1.jpg"] */
       },
       {
         id:     "hsc",
@@ -132,7 +132,7 @@ const SITE_DATA = {
           "I completed my Higher Secondary Certificate from Gaibandha Government College in 2018. Those two years were intense yet formative — demanding schedules, regular tests, and relentless academic pressure that shaped my resilience.",
           "Class Day and college camaraderie remain cherished memories. After successfully passing HSC in 2018, I shifted focus toward engineering admission preparation."
         ],
-        slides: ["../assets/images/slide6.jpg"]
+     /*   slides: ["../assets/images/slide6.jpg"] */
       },
       {
         id:     "ssc",
@@ -147,7 +147,7 @@ const SITE_DATA = {
           "My school journey began at Gaibandha Govt. Boys' High School in 2011. I sat for the Junior School Certificate (JSC) and earned a scholarship for academic performance. I then chose the Science group for SSC (session 2014–2015, exam 2016).",
           "Those school years were the most cherished — exploration, friendship, sports, competitions, and memories that laid the foundation for my personal growth."
         ],
-        slides: ["../assets/images/slide9.jpg"]
+     /*   slides: ["../assets/images/slide9.jpg"] */
       }
     ]
   },
@@ -174,7 +174,7 @@ const SITE_DATA = {
             title: "Microcontroller-based Energy Efficient Escalator using Arduino Uno",
             desc:  "Built an Arduino-controlled escalator prototype that activates only when passengers are detected. Integrated sensors and relays to control motor operation.",
             drive: "",
-            slides:["../assets/images/slide12.jpg"]
+          /*  slides:["../assets/images/slide12.jpg"] */
           },
           {
             title: "IoT-Based Automatic Fish Feeder",
@@ -186,7 +186,7 @@ const SITE_DATA = {
             title: "Optimum Power Control at Different Loading Using Current Injector Device",
             desc:  "Developed a power balancing system using current injectors, relays, and MCBs for smart substation control. Optimized load distribution across phases.",
             drive: "",
-            slides:["../assets/images/slide14.jpg","../assets/images/slide15.jpg"]
+         /*   slides:["../assets/images/slide14.jpg","../assets/images/slide15.jpg"] */
           },
           {
             title: "PID Controller Design for Electric Traction Motor",
@@ -198,7 +198,7 @@ const SITE_DATA = {
             title: "Different CMOS SRAM Circuits' Implementation and Performance Analysis — Cadence Virtuoso",
             desc:  "Designed and simulated 7T–10T CMOS SRAM circuits in Cadence Virtuoso. Evaluated performance metrics such as delay, power consumption, and area.",
             drive: "",
-            slides:["../assets/images/slide19.jpg","../assets/images/slide20.jpg","../assets/images/slide21.jpg","../assets/images/slide22.jpg"]
+         /*   slides:["../assets/images/slide19.jpg","../assets/images/slide20.jpg","../assets/images/slide21.jpg","../assets/images/slide22.jpg"] */
           },
           {
             title: "SG3525 PWM Inverter 12V to 220V, 300W using two IRF-520 transistors",
@@ -210,7 +210,7 @@ const SITE_DATA = {
             title: "2D Illustration of 800 sq ft Flat and Electrical Load Connection Design using AutoCAD",
             desc:  "Created a 2D flat layout in AutoCAD with complete electrical load design — load calculation, cable sizing, MCB/RCB selection, and switchboard placement.",
             drive: "",
-            slides:["../assets/images/slide27.jpg","../assets/images/slide28.jpg"]
+            /* slides:["../assets/images/slide27.jpg","../assets/images/slide28.jpg"] */
           }
         ]
       }
