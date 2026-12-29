@@ -117,7 +117,7 @@ const SITE_DATA = {
         ],
         tools: "OrCAD/PSPICE · Proteus · Quartus · MATLAB/Simulink · AutoCAD · PowerWorld · Cadence Virtuoso · HOMER Pro · Origin",
         hardware: "Arduino Uno · Arduino Nano · ESP8266 NodeMCU · MPU 8086 · FPGA Board · Various sensor systems",
-        slides: ["../assets/images/slide1.jpg","../assets/images/slide2.jpg","../assets/images/slide3.jpg","../assets/images/slide4.jpg","../assets/images/slide5.jpg"]
+        slides: ["../assets/images/slide1.jpg"]
       },
       {
         id:     "hsc",
@@ -132,7 +132,7 @@ const SITE_DATA = {
           "I completed my Higher Secondary Certificate from Gaibandha Government College in 2018. Those two years were intense yet formative — demanding schedules, regular tests, and relentless academic pressure that shaped my resilience.",
           "Class Day and college camaraderie remain cherished memories. After successfully passing HSC in 2018, I shifted focus toward engineering admission preparation."
         ],
-        slides: ["../assets/images/slide6.jpg","../assets/images/slide7.jpg"]
+        slides: ["../assets/images/slide6.jpg"]
       },
       {
         id:     "ssc",
@@ -147,7 +147,7 @@ const SITE_DATA = {
           "My school journey began at Gaibandha Govt. Boys' High School in 2011. I sat for the Junior School Certificate (JSC) and earned a scholarship for academic performance. I then chose the Science group for SSC (session 2014–2015, exam 2016).",
           "Those school years were the most cherished — exploration, friendship, sports, competitions, and memories that laid the foundation for my personal growth."
         ],
-        slides: ["../assets/images/slide8.jpg","../assets/images/slide9.jpg"]
+        slides: ["../assets/images/slide9.jpg"]
       }
     ]
   },
